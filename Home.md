@@ -1,6 +1,7 @@
 Welcome to the Real-Time-Well-Log-Prediction-from-Drilling-Data-Using-Machine-Learning wiki!
 
-Class Project 
+Class Project
+
 Course:Data Analytics
 
 This course covered:
